@@ -1,0 +1,14 @@
+F:\.netLearn\bin\Debug\net10.0\.netLearn.exe
+F:\.netLearn\bin\Debug\net10.0\.netLearn.deps.json
+F:\.netLearn\bin\Debug\net10.0\.netLearn.runtimeconfig.json
+F:\.netLearn\bin\Debug\net10.0\.netLearn.dll
+F:\.netLearn\bin\Debug\net10.0\.netLearn.pdb
+F:\.netLearn\obj\Debug\net10.0\.netLearn.GeneratedMSBuildEditorConfig.editorconfig
+F:\.netLearn\obj\Debug\net10.0\.netLearn.AssemblyInfoInputs.cache
+F:\.netLearn\obj\Debug\net10.0\.netLearn.AssemblyInfo.cs
+F:\.netLearn\obj\Debug\net10.0\.netLearn.csproj.CoreCompileInputs.cache
+F:\.netLearn\obj\Debug\net10.0\.netLearn.dll
+F:\.netLearn\obj\Debug\net10.0\refint\.netLearn.dll
+F:\.netLearn\obj\Debug\net10.0\.netLearn.pdb
+F:\.netLearn\obj\Debug\net10.0\.netLearn.genruntimeconfig.cache
+F:\.netLearn\obj\Debug\net10.0\ref\.netLearn.dll
